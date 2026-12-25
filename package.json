@@ -1,0 +1,50 @@
+{
+  "name": "jonex-hospital-aba",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.ts",
+    "dev": "cross-env tsx server.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "tsx --test src/core/*.test.ts src/db/*.test.ts src/auth/*.test.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:seed": "tsx src/db/seed.ts"
+  },
+  "private": true,
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "@google/genai": "^2.4.0",
+    "@neondatabase/serverless": "^1.2.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/google.maps": "^3.67.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vis.gl/react-google-maps": "^1.10.2",
+    "@vitejs/plugin-react": "^6.3.0",
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "express": "^5.1.0",
+    "globals": "^17.14.0",
+    "lucide-react": "^1.80.0",
+    "motion": "^12.23.24",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "tsx": "^4.23.15",
+    "vite": "^8.3.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^20.17.19",
+    "cross-env": "^10.1.0",
+    "eslint": "^9.39.1",
+    "tailwindcss": "^4.1.12",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "8.47.0"
+  }
+}
